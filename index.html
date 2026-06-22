@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Band</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fffafc;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#ff69b4,#32cd32);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+/* Navigation */
+nav{
+    background:#ff69b4;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#32cd32;
+}
+
+/* Hero Section */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:#e8ffe8;
+}
+
+.hero img{
+    width:90%;
+    max-width:900px;
+    border-radius:15px;
+}
+
+.hero h2{
+    color:#ff1493;
+    margin-top:20px;
+    font-size:35px;
+}
+
+.hero p{
+    color:#228b22;
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* Section */
+section{
+    padding:50px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#ff1493;
+    font-size:32px;
+}
+
+/* About */
+.about{
+    text-align:center;
+    color:#228b22;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* Members */
+.members{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+}
+
+.card h3{
+    color:#ff1493;
+    margin:10px 0;
+}
+
+.card p{
+    color:#228b22;
+    margin-bottom:15px;
+}
+
+/* Events */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+table th{
+    background:#ff69b4;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:12px;
+    text-align:center;
+    border:1px solid #ddd;
+    color:#228b22;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+    color:#228b22;
+    font-size:20px;
+    line-height:2;
+}
+
+/* Footer */
+footer{
+    background:#32cd32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .members{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    header h1{
+        font-size:32px;
+    }
+
+    .hero h2{
+        font-size:28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎵 MUSIC BAND 🎵</h1>
+    <p>Feel The Music, Live The Moment</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#members">Members</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=1200" alt="Music Band">
+    <h2>Welcome to Music Band</h2>
+    <p>Experience energetic performances and unforgettable musical moments.</p>
+</div>
+
+<section id="about">
+    <h2>About The Band</h2>
+    <div class="about">
+        <p>
+            Music Band is a talented group of musicians performing Pop, Rock,
+            Classical and Fusion music. Our mission is to spread happiness
+            through music and entertain audiences with spectacular live shows.
+        </p>
+    </div>
+</section>
+
+<section id="members">
+    <h2>Band Members</h2>
+
+    <div class="members">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" alt="">
+            <h3>Rahul Kumar</h3>
+            <p>Lead Singer</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="">
+            <h3>Priya Sharma</h3>
+            <p>Guitarist</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400" alt="">
+            <h3>Arjun Patel</h3>
+            <p>Drummer</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400" alt="">
+            <h3>Ananya Rao</h3>
+            <p>Keyboard Player</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="events">
+    <h2>Upcoming Events</h2>
+
+    <table>
+        <tr>
+            <th>Date</th>
+            <th>Event</th>
+            <th>Location</th>
+        </tr>
+
+        <tr>
+            <td>10 July 2026</td>
+            <td>Summer Music Festival</td>
+            <td>Bangalore</td>
+        </tr>
+
+        <tr>
+            <td>25 July 2026</td>
+            <td>Live Rock Night</td>
+            <td>Mysore</td>
+        </tr>
+
+        <tr>
+            <td>15 August 2026</td>
+            <td>Independence Day Concert</td>
+            <td>Chennai</td>
+        </tr>
+
+        <tr>
+            <td>05 September 2026</td>
+            <td>College Cultural Fest</td>
+            <td>Hyderabad</td>
+        </tr>
+    </table>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact">
+        <p>📧 musicband@gmail.com</p>
+        <p>📞 +91 9108524247</p>
+        <p>📍 Karnataka, India</p>
+    </div>
+</section>
+
+<footer>
+    <h3>© 2026 Music Band | All Rights Reserved</h3>
+</footer>
+
+</body>
+</html>
